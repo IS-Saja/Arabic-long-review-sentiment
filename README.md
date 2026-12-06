@@ -81,9 +81,9 @@ python src/compute_uncertainty.py results/error_analysis_all_reviews.csv
 | Macro-F1 | 83.83% | 86.38% |
 
 Macro-F1 difference: +2.55 points, 95% bootstrap CI [-2.28, +7.33]; McNemar exact p = 0.080.
-![Performance comparison](results/figures/performance.png)
+![Performance comparison](figures/performance.png)
 
-![Confusion matrices](results/figures/confusion.png)
+![Confusion matrices](figures/confusion.png)
 
 Small differences may occur when re-running because of GPU randomness and library versions.
 
