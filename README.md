@@ -1,6 +1,6 @@
 # Comparing Truncation and Chunk-Based Processing for Arabic Long-Review Sentiment Classification
 
-Author: Saja Abdullah Alshahrani
+Author: Saja Abdullah
 
 An experiment comparing two ways of handling long Arabic book reviews with AraBERT: keeping only the first 128 tokens, or splitting the review into chunks and averaging their predictions.
 
@@ -12,9 +12,7 @@ Does chunk-based processing improve sentiment classification of long Arabic revi
 notebooks/   1_ truncation, 2_ chunk-based, 3_ results analysis
 src/         compute_uncertainty.py
 data/        test_split_ids.csv (review IDs and labels only)
-results/     comparison tables, predictions, error categories, figures/
-report/      project report (PDF and Word)
-slides/      presentation (PDF)
+figures/
 ```
 
 ## 3. Data
@@ -92,8 +90,6 @@ One seed per approach, different warm-up and precision settings between the two 
 
 The training loss figure uses truncation values read approximately from the saved plot.
 
-## 9. AI use declaration
-Claude (Anthropic) was used to organize and improve the report, check reported values against result files, compute confidence intervals, McNemar's test and error counts, propose error categories, and prepare `compute_uncertainty.py`, this README and the presentation. The author is responsible for the submitted work.
 
 ## References
 - Aly, M., & Atiya, A. (2013). LABR: A large scale Arabic book reviews dataset. https://aclanthology.org/P13-2088/
