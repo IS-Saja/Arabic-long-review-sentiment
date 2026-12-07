@@ -9,7 +9,7 @@ Does chunk-based processing improve sentiment classification of long Arabic revi
 
 ## 2. Repository structure
 ```
-notebooks/   1_ truncation, 2_ chunk-based, 3_ results analysis
+notebooks/   1_ truncation, 2_ chunk-based, 3_ results analysis, LABR_Data_Collection_and_Preprocessing
 src/         compute_uncertainty.py
 data/        test_split_ids.csv (review IDs and labels only)
 figures/
